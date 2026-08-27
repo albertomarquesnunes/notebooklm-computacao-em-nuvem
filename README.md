@@ -113,18 +113,9 @@ As respostas foram conferidas com as fontes carregadas antes de serem incorporad
 
 # Engenharia de prompts
 
-## Prompt 1 — Visão geral do tema
-```text
-Com base exclusivamente nas fontes carregadas, explique o que é computação em nuvem para um profissional de tecnologia da informação que está revisando os fundamentos do tema.
+## Estrutura do projeto
 
-Organize a resposta nas seguintes partes:
+- [Engenharia de prompts](./prompts/README.md)
+- [Fontes utilizadas](./fontes/README.md)
+- [Evidências dos testes](./evidencias/README.md)
 
-1. Definição de computação em nuvem;
-2. Principais características;
-3. Modelos de serviço;
-4. Modelos de implantação;
-5. Benefícios;
-6. Riscos e limitações;
-7. Exemplos práticos.
-
-Cite as fontes utilizadas em cada seção.
