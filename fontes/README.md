@@ -1,7 +1,7 @@
 # Fontes
 
 
-NIST — The Definition of Cloud Computing:[https://csrc.nist.gov/pubs/sp/800/145/final](https://csrc.nist.gov/pubs/sp/800/145/final)
+NIST — The Definition of Cloud Computing: [https://csrc.nist.gov/pubs/sp/800/145/final](https://csrc.nist.gov/pubs/sp/800/145/final)
 
 NIST — PDF da definição de computação em nuvem: [https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-145.pdf](https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-145.pdf)
 

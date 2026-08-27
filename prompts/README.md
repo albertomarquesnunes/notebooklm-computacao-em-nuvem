@@ -13,3 +13,18 @@ Organize a resposta nas seguintes partes:
 7. Exemplos práticos de uso.
 
 Cite as fontes utilizadas em cada seção e sinalize quando houver diferenças de terminologia entre as fontes.
+
+
+# Comparação das fontes
+
+Compare as definições de computação em nuvem apresentadas pelas fontes carregadas.
+
+Identifique:
+
+- pontos em comum;
+- diferenças de enfoque;
+- conceitos presentes no NIST e ausentes nas fontes comerciais;
+- conceitos enfatizados por AWS, Microsoft ou Google Cloud;
+- qual fonte é mais adequada para uma definição acadêmica;
+- qual fonte é mais adequada para uma visão prática de mercado.
+
