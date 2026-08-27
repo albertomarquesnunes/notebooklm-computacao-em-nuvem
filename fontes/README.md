@@ -11,6 +11,6 @@ Microsoft — Cloud Adoption Framework: [https://learn.microsoft.com/pt-br/azure
 
 Google Cloud — What is Cloud Computing?: [https://cloud.google.com/learn/what-is-cloud-computing](https://cloud.google.com/learn/what-is-cloud-computing)
 
-Como fonte complementar sobre arquitetura:
+# Fonte complementar sobre arquitetura:
 
 Google Cloud Well-Architected Framework: [https://docs.cloud.google.com/architecture/framework](https://docs.cloud.google.com/architecture/framework)
